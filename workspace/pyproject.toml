@@ -22,3 +22,6 @@ package_c = { workspace = true }
 
 [dependency-groups]
 dev = ["pytest"]
+
+[tool.uv]
+constraint-dependencies = ["sqlparse>=0.6.0"]
